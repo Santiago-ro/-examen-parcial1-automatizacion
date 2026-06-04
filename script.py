@@ -1,0 +1,5 @@
+print('Nombre: Santiago Rivera Gutiérrez')
+print('Comandos favoritos:')
+print('1. git checkout -b')
+print('2. git status')
+print('3. git log --oneline')
