@@ -1,0 +1,5 @@
+1. git init: Inicializa un repositorio Git local.
+2. git status: Muestra el estado del directorio de trabajo.
+3. git add: Añade cambios al área de preparación (staging).
+4. git commit: Guarda los cambios en el historial local.
+5. git branch: Gestiona las ramas del repositorio.
